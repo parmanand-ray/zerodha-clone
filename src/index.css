@@ -11,3 +11,11 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.nav-item{
+  margin-left: 10%;
+}
+.footer-links a{
+  text-decoration: none;
+  line-height: 2;
+  color: #766a6a;
+}
